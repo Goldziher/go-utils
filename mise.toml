@@ -4,9 +4,9 @@ lockfile = true
 lockfile_platforms = ["linux-x64", "linux-arm64", "macos-arm64", "windows-x64"]
 
 [tools]
-go = "1.27.3"
-node = "26.13.0"
-"github:Goldziher/poly" = "0.32.1"
+go = "1.27.5"
+node = "26.15.1"
+"github:Goldziher/poly" = "0.38.0"
 
 [tasks.test]
 description = "Run the Go tests with a coverage profile"

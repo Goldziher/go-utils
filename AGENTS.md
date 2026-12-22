@@ -8,7 +8,7 @@ Use MCP server: ai-rulez mcp
 Regenerate: ai-rulez generate
 
 Docs: https://github.com/Goldziher/ai-rulez
-Content-Hash: blake3:8b6612d82cff033e8b757bd6b733033d7bd8b8c259f1068d6e0299417622d118
+Content-Hash: blake3:3724c3214ac1c35adfef9709a65f672421ad25032b70f8465a9fa250165cef3b
 -->
 
 # go-utils
@@ -451,3 +451,7 @@ When a task aligns with a specialized agent listed below, delegate to that agent
 - **docs-writer**: Use when writing or updating documentation, READMEs, or changelogs
 - **security-auditor**: Use when auditing code or dependencies for security vulnerabilities
 - **test-writer**: Use when writing tests — follows TDD red-green-refactor cycle
+
+## Worktrees
+
+After git or your host creates a linked worktree, run `ai-rulez worktree setup <path>` from this checkout to provision it, or `ai-rulez worktree create <path> --branch <branch>` when you create the worktree yourself. Carrying machine-local files into the worktree is opt-in with `--copy-local`; consent is explicit, never a default.
